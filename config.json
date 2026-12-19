@@ -1,0 +1,18 @@
+{
+  "seed": 42,
+  "folders": {
+    "data": "data",
+    "outputs": "outputs",
+    "figures": "outputs/figures",
+    "tables": "outputs/tables",
+    "notebooks": "notebooks",
+    "governance": "ai_governance"
+  },
+  "data_files": {
+    "rf1": "data_rf1_forecast.csv",
+    "table_c1": "nhess-22-2031-2022-t05.xlsx",
+    "table_c2": "nhess-22-2031-2022-t06.xlsx"
+  },
+  "rf1_sha256": "9adbb58d1a4722189476ff4f458f0d99c7e8e5c37b912d6cf93b11e47a15f7e5",
+  "drive_project_dir": "/content/drive/MyDrive/ML_Project"
+}
