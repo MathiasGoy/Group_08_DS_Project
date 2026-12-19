@@ -1,0 +1,45 @@
+model,metric,value,ci_low,ci_high
+Majority,f2_high,0.0,0.0,0.0
+Majority,mae,0.656,0.618,0.698
+Majority,bacc_23,0.5,0.5,0.5
+Majority,accuracy,0.373,0.337,0.408
+Persistence,f2_high,0.33,0.16,0.484
+Persistence,mae,0.258,0.229,0.287
+Persistence,bacc_23,0.788,0.759,0.817
+Persistence,accuracy,0.749,0.723,0.775
+Logistic regression,f2_high,0.549,0.459,0.621
+Logistic regression,mae,0.348,0.327,0.369
+Logistic regression,bacc_23,0.78,0.76,0.799
+Logistic regression,accuracy,0.675,0.656,0.695
+Random forest,f2_high,0.542,0.45,0.614
+Random forest,mae,0.292,0.274,0.311
+Random forest,bacc_23,0.786,0.766,0.805
+Random forest,accuracy,0.714,0.695,0.732
+Gradient boosting,f2_high,0.484,0.399,0.556
+Gradient boosting,mae,0.292,0.273,0.311
+Gradient boosting,bacc_23,0.783,0.764,0.802
+Gradient boosting,accuracy,0.715,0.696,0.734
+Soft voting,f2_high,0.556,0.464,0.629
+Soft voting,mae,0.287,0.268,0.306
+Soft voting,bacc_23,0.79,0.769,0.809
+Soft voting,accuracy,0.72,0.702,0.739
+Random forest [Measured + modelled],f2_high,0.559,0.46,0.638
+Random forest [Measured + modelled],mae,0.298,0.278,0.318
+Random forest [Measured + modelled],bacc_23,0.782,0.761,0.802
+Random forest [Measured + modelled],accuracy,0.71,0.69,0.729
+Random forest [Measured + stability],f2_high,0.382,0.313,0.449
+Random forest [Measured + stability],mae,0.378,0.361,0.394
+Random forest [Measured + stability],bacc_23,0.742,0.725,0.759
+Random forest [Measured + stability],accuracy,0.638,0.623,0.652
+Random forest [All],f2_high,0.542,0.45,0.614
+Random forest [All],mae,0.292,0.274,0.311
+Random forest [All],bacc_23,0.786,0.766,0.805
+Random forest [All],accuracy,0.714,0.695,0.732
+Multiclass boosting,f2_high,0.538,0.452,0.608
+Multiclass boosting,mae,0.303,0.284,0.324
+Multiclass boosting,bacc_23,0.78,0.76,0.798
+Multiclass boosting,accuracy,0.704,0.685,0.723
+Frank and Hall (boosting),f2_high,0.581,0.484,0.65
+Frank and Hall (boosting),mae,0.363,0.338,0.39
+Frank and Hall (boosting),bacc_23,0.766,0.745,0.787
+Frank and Hall (boosting),accuracy,0.653,0.628,0.678

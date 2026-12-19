@@ -1,0 +1,11 @@
+comparison,metric,mean_diff,seasons_better,wilcoxon_p
+All vs Measured + modelled,f2_high,0.0021,8/21,1.0
+All vs Measured + modelled,bacc_23,0.0028,18/21,0.0033
+All vs Measured + modelled,mae,-0.007,19/21,0.0029
+All vs Measured + modelled,f1_macro,-0.0014,17/21,0.0595
+All vs Measured + modelled,acc_change,0.0027,10/21,0.3341
+Measured + stability vs Measured + modelled,f2_high,-0.0782,3/21,0.0
+Measured + stability vs Measured + modelled,bacc_23,-0.0303,0/21,0.0
+Measured + stability vs Measured + modelled,mae,0.0499,1/21,0.0
+Measured + stability vs Measured + modelled,f1_macro,-0.0643,2/21,0.0007
+Measured + stability vs Measured + modelled,acc_change,-0.0081,6/21,0.093

@@ -1,0 +1,16 @@
+params,mean_test_f2_high,std_test_f2_high,mean_test_mae,mean_test_f1_macro,model
+{'model__C': 0.01},0.47548187701956485,0.0854573082381415,-0.39869726952793166,0.44554333960460896,Logistic regression
+{'model__C': 0.1},0.4785543866540751,0.07635656662455188,-0.3938200067386653,0.44830989054404097,Logistic regression
+{'model__C': 1.0},0.471488900970654,0.08571944463320232,-0.3923936722067123,0.4493095080965371,Logistic regression
+"{'model__max_depth': None, 'model__max_features': 'sqrt', 'model__min_samples_leaf': 5}",0.4365999514871956,0.08581974561109772,-0.3356157244948183,0.5652778524139072,Random forest
+"{'model__max_depth': None, 'model__max_features': 'sqrt', 'model__min_samples_leaf': 20}",0.47861940931955654,0.07848730365998681,-0.37098010914545143,0.4608597042897345,Random forest
+"{'model__max_depth': None, 'model__max_features': 0.2, 'model__min_samples_leaf': 5}",0.4444030029806894,0.06774685004814873,-0.3345119659205971,0.48770384465117367,Random forest
+"{'model__max_depth': None, 'model__max_features': 0.2, 'model__min_samples_leaf': 20}",0.4719988916218976,0.0836919313186884,-0.365550216910912,0.4629728084756108,Random forest
+"{'model__max_depth': 20, 'model__max_features': 'sqrt', 'model__min_samples_leaf': 5}",0.4355363147324405,0.0715039861555654,-0.3356581686385907,0.5663075970390156,Random forest
+"{'model__max_depth': 20, 'model__max_features': 'sqrt', 'model__min_samples_leaf': 20}",0.47964063364996545,0.07717345379386298,-0.37038069954998454,0.46108296495743345,Random forest
+"{'model__max_depth': 20, 'model__max_features': 0.2, 'model__min_samples_leaf': 5}",0.43620420652940983,0.07409502296637166,-0.33418297389851087,0.5270956478028167,Random forest
+"{'model__max_depth': 20, 'model__max_features': 0.2, 'model__min_samples_leaf': 20}",0.4720411737194757,0.08352873855270912,-0.36541405717017583,0.46284165758749435,Random forest
+"{'model__l2_regularization': 0.0, 'model__max_leaf_nodes': 31}",0.3863702581747843,0.08754704269217291,-0.32158776178685605,0.493695799844539,Gradient boosting
+"{'model__l2_regularization': 0.0, 'model__max_leaf_nodes': 63}",0.2760346548438117,0.07933491274078562,-0.31985052394266394,0.55694459969321,Gradient boosting
+"{'model__l2_regularization': 1.0, 'model__max_leaf_nodes': 31}",0.3590787134321967,0.09201782013954929,-0.3234638475664435,0.5289184862670012,Gradient boosting
+"{'model__l2_regularization': 1.0, 'model__max_leaf_nodes': 63}",0.30936686273652575,0.07717215694235972,-0.321485815805126,0.5231984963877842,Gradient boosting

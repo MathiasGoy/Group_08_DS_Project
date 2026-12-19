@@ -1,0 +1,17 @@
+comparison,metric,diff,ci_low,ci_high,excludes_0
+Soft voting - Persistence,f2_high,0.226,0.054,0.379,True
+Soft voting - Persistence,mae,0.029,0.001,0.058,True
+Soft voting - Persistence,bacc_23,0.001,-0.028,0.029,False
+Soft voting - Persistence,accuracy,-0.029,-0.057,-0.003,True
+Random forest [All] - Random forest [Measured + modelled],f2_high,-0.017,-0.036,0.002,False
+Random forest [All] - Random forest [Measured + modelled],mae,-0.006,-0.01,-0.001,True
+Random forest [All] - Random forest [Measured + modelled],bacc_23,0.004,0.001,0.008,True
+Random forest [All] - Random forest [Measured + modelled],accuracy,0.004,0.0,0.009,True
+Random forest [Measured + stability] - Random forest [Measured + modelled],f2_high,-0.178,-0.238,-0.095,True
+Random forest [Measured + stability] - Random forest [Measured + modelled],mae,0.08,0.065,0.095,True
+Random forest [Measured + stability] - Random forest [Measured + modelled],bacc_23,-0.039,-0.053,-0.025,True
+Random forest [Measured + stability] - Random forest [Measured + modelled],accuracy,-0.072,-0.087,-0.058,True
+Frank and Hall (boosting) - Multiclass boosting,f2_high,0.043,0.002,0.081,True
+Frank and Hall (boosting) - Multiclass boosting,mae,0.06,0.049,0.071,True
+Frank and Hall (boosting) - Multiclass boosting,bacc_23,-0.014,-0.02,-0.006,True
+Frank and Hall (boosting) - Multiclass boosting,accuracy,-0.051,-0.063,-0.04,True

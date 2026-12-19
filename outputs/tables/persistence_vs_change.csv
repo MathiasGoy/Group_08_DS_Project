@@ -1,0 +1,7 @@
+model,days,rows,accuracy,f1_macro
+Persistence,same level,198843,1.0,1.0
+Persistence,level changes,40892,0.0,0.0
+Logistic regression,same level,198843,0.648,0.443
+Logistic regression,level changes,40892,0.551,0.442
+Random forest,same level,198843,0.699,0.487
+Random forest,level changes,40892,0.591,0.446
